@@ -1,0 +1,4 @@
+{"name":"Luna, tu agenda","short_name":"Luna","description":"Agenda personal de Giacomo","lang":"es","id":"./","start_url":"./","scope":"./","display":"standalone","background_color":"#0A201A","theme_color":"#0A201A",
+"icons":[{"src":"icono-192.png","sizes":"192x192","type":"image/png"},{"src":"icono-512.png","sizes":"512x512","type":"image/png"},{"src":"icono-mask.png","sizes":"512x512","type":"image/png","purpose":"maskable"}],
+"shortcuts":[{"name":"Agregar pendiente","url":"./?nuevo=1","icons":[{"src":"icono-192.png","sizes":"192x192"}]},{"name":"Agenda","url":"./#agenda"}],
+"share_target":{"action":"./compartir","method":"POST","enctype":"multipart/form-data","params":{"title":"title","text":"text","url":"url"}}}

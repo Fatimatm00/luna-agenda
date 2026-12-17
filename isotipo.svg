@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><defs>
+<radialGradient id="li-fondo" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#123D2E"/><stop offset=".5" stop-color="#0B251C"/><stop offset="1" stop-color="#06130E"/></radialGradient>
+<linearGradient id="li-cabeza" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D28750"/><stop offset=".6" stop-color="#C8773F"/><stop offset="1" stop-color="#B0642F"/></linearGradient>
+<linearGradient id="li-oreja" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A85A2A"/><stop offset="1" stop-color="#6E3517"/></linearGradient>
+<linearGradient id="li-hocico" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A4A2C"/><stop offset="1" stop-color="#5A2C18"/></linearGradient>
+<radialGradient id="li-nariz" cx="40%" cy="30%" r="70%"><stop offset="0" stop-color="#6A3A28"/><stop offset="1" stop-color="#2A120A"/></radialGradient>
+<linearGradient id="li-tapa" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="#FFD033"/><stop offset=".6" stop-color="#FFC914"/><stop offset="1" stop-color="#F2B400"/></linearGradient>
+<radialGradient id="li-uva" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#8E4FAF"/><stop offset=".6" stop-color="#6E2F8C"/><stop offset="1" stop-color="#55206F"/></radialGradient>
+<linearGradient id="li-pata" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CF8650"/><stop offset="1" stop-color="#BC6E38"/></linearGradient>
+<filter id="li-sombra" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#000" flood-opacity=".4"/></filter>
+<filter id="li-sombra2" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="1.2" stdDeviation="1" flood-color="#2A1206" flood-opacity=".25"/></filter>
+</defs><rect width="120" height="120" fill="url(#li-fondo)"/><ellipse cx="60" cy="108" rx="40" ry="6" fill="#000" opacity=".2"/><g transform="translate(60 59) scale(1.08) translate(-60 -60)"><g transform="translate(19 1) scale(.68)" filter="url(#li-sombra)">
+<path d="M27 36q-15 4-13 27q9 2 18-11z" fill="url(#li-oreja)"/><path d="M93 36q15 4 13 27q-9 2-18-11z" fill="url(#li-oreja)"/>
+<path d="M60 17q35 0 36 35q1 27-15 39q-9 8-21 8t-21-8q-16-12-15-39q1-35 36-35z" fill="url(#li-cabeza)"/>
+<clipPath id="li-cab"><path d="M60 17q35 0 36 35q1 27-15 39q-9 8-21 8t-21-8q-16-12-15-39q1-35 36-35z"/></clipPath><g clip-path="url(#li-cab)"><ellipse cx="98" cy="60" rx="24" ry="50" fill="#5A2A10" opacity=".1"/><ellipse cx="22" cy="60" rx="14" ry="44" fill="#5A2A10" opacity=".06"/></g>
+<path d="M36 30q8-11 24-12" stroke="#F0BC88" stroke-width="2" fill="none" stroke-linecap="round" opacity=".25"/>
+<path d="M44 30q16-6 32 0M42 37q18-6 36 0M47 44q13-4 26 0" stroke="#9A5024" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M44 31.6q16-6 32 0M42 38.6q18-6 36 0" stroke="#E0A06A" stroke-width="1" fill="none" stroke-linecap="round" opacity=".3"/>
+<path d="M39 47q8 4 14 5M67 52q6-1 14-5" stroke="#5E2C12" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+<ellipse cx="47" cy="57.5" rx="3.8" ry="4.2" fill="#120B07"/><circle cx="48.6" cy="55.6" r="1.5" fill="#fff"/>
+<ellipse cx="73" cy="57.5" rx="3.8" ry="4.2" fill="#120B07"/><circle cx="74.6" cy="55.6" r="1.5" fill="#fff"/>
+<path d="M38 64q-2 25 22 29q24-4 22-29q-8-6-22-6t-22 6z" fill="url(#li-hocico)"/>
+<path d="M38 66q-6 14 4 24M82 66q6 14-4 24" stroke="#4A220F" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+<ellipse cx="60" cy="66.5" rx="9.6" ry="6.4" fill="url(#li-nariz)"/><ellipse cx="56.6" cy="64.4" rx="2.6" ry="1.5" fill="#9A6A58" opacity=".6"/>
+<path d="M60 72.5v5" stroke="#2A120A" stroke-width="2"/>
+<path d="M46 83q14-6 28 0" stroke="#2A120A" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<g transform="rotate(-5 60 82)" filter="url(#li-sombra)">
+<rect x="31" y="61" width="58" height="44" rx="5" fill="#B57F00"/>
+<rect x="31" y="58" width="58" height="44" rx="5" fill="url(#li-tapa)"/>
+<rect x="31" y="58" width="7" height="44" rx="3" fill="#D99A00"/>
+<path d="M39 59.5h47" stroke="#FFE68A" stroke-width=".8" stroke-linecap="round" opacity=".5"/>
+<rect x="42.4" y="54" width="3.2" height="7.5" rx="1.6" fill="#10241C"/><rect x="43.1" y="54.6" width="1" height="4" rx=".5" fill="#4C7A66"/><rect x="50.4" y="54" width="3.2" height="7.5" rx="1.6" fill="#10241C"/><rect x="51.1" y="54.6" width="1" height="4" rx=".5" fill="#4C7A66"/><rect x="58.4" y="54" width="3.2" height="7.5" rx="1.6" fill="#10241C"/><rect x="59.1" y="54.6" width="1" height="4" rx=".5" fill="#4C7A66"/><rect x="66.4" y="54" width="3.2" height="7.5" rx="1.6" fill="#10241C"/><rect x="67.1" y="54.6" width="1" height="4" rx=".5" fill="#4C7A66"/><rect x="74.4" y="54" width="3.2" height="7.5" rx="1.6" fill="#10241C"/><rect x="75.1" y="54.6" width="1" height="4" rx=".5" fill="#4C7A66"/><rect x="82.4" y="54" width="3.2" height="7.5" rx="1.6" fill="#10241C"/><rect x="83.1" y="54.6" width="1" height="4" rx=".5" fill="#4C7A66"/>
+<g transform="translate(63.5 74.5) scale(.8) translate(-63 -72)" filter="url(#li-sombra2)">
+<path d="M64 66q1-4 4-5" stroke="#2F6B3A" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+<path d="M67 62q6-4 9 1q-5 3-9-1z" fill="#3E9B4F"/><path d="M68 62.4q4-1.6 7 .4" stroke="#8FD49A" stroke-width=".7" fill="none"/>
+<circle cx="56" cy="70" r="3.7" fill="url(#li-uva)"/><circle cx="54.8" cy="68.7" r="1" fill="#D6B4E6" opacity=".55"/><circle cx="63" cy="70" r="3.7" fill="url(#li-uva)"/><circle cx="61.8" cy="68.7" r="1" fill="#D6B4E6" opacity=".55"/><circle cx="70" cy="70" r="3.7" fill="url(#li-uva)"/><circle cx="68.8" cy="68.7" r="1" fill="#D6B4E6" opacity=".55"/><circle cx="59.5" cy="76" r="3.7" fill="url(#li-uva)"/><circle cx="58.3" cy="74.7" r="1" fill="#D6B4E6" opacity=".55"/><circle cx="66.5" cy="76" r="3.7" fill="url(#li-uva)"/><circle cx="65.3" cy="74.7" r="1" fill="#D6B4E6" opacity=".55"/><circle cx="63" cy="82" r="3.7" fill="url(#li-uva)"/><circle cx="61.8" cy="80.7" r="1" fill="#D6B4E6" opacity=".55"/>
+</g>
+<text x="63.5" y="97" text-anchor="middle" font-family="'Archivo Variable', Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="8.2" font-weight="850" font-stretch="125%" letter-spacing="2.4" fill="#FFE68A" opacity=".45" dx="1.2">LUNA</text>
+<text x="63.5" y="96.4" text-anchor="middle" font-family="'Archivo Variable', Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="8.2" font-weight="850" font-stretch="125%" letter-spacing="2.4" fill="#10241C" dx="1.2">LUNA</text>
+</g>
+<g filter="url(#li-sombra2)">
+<ellipse cx="34" cy="80" rx="7.4" ry="6.3" fill="url(#li-pata)"/><path d="M30 77v4M34 76v5M38 77v4" stroke="#8A4520" stroke-width="1.3" stroke-linecap="round"/>
+<ellipse cx="86" cy="78" rx="7.4" ry="6.3" fill="url(#li-pata)"/><path d="M82 75v4M86 74v5M90 75v4" stroke="#8A4520" stroke-width="1.3" stroke-linecap="round"/>
+</g></g></svg>
