@@ -1,6 +1,6 @@
 // Funciona sin internet y recibe texto compartido desde WhatsApp en Android.
-const ARCHIVOS = ["./","./manifest.webmanifest","./icono-192.png","./assets/archivo-latin-ext-wdth-normal-7khWdh9v.woff2","./assets/archivo-latin-wdth-normal-DY7AcnAa.woff2","./assets/dist-CQ5W2m4m.js","./assets/drag-measure-RRjNgUSO.js","./assets/index-BeD79KoV.css","./assets/index-ZcTz3CQg.js","./assets/layout-fetched-B2OxLEav.js","./assets/measure-DFORPLOM.js"] // la compilación completa esta lista
-const C = 'paddock-d61f4ef1'
+const ARCHIVOS = ["./","./manifest.webmanifest","./icono-192.png","./assets/archivo-latin-ext-wdth-normal-7khWdh9v.woff2","./assets/archivo-latin-wdth-normal-DY7AcnAa.woff2","./assets/dist-CQ5W2m4m.js","./assets/drag-measure-CngzhqNn.js","./assets/index-BeD79KoV.css","./assets/index-YBRrbXPl.js","./assets/layout-fetched-Cc3FMM_B.js","./assets/measure-BXHfEFJf.js"] // la compilación completa esta lista
+const C = 'paddock-e93a1d12'
 self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(ARCHIVOS.map(a => new Request(a, { cache: 'reload' })))).then(() => self.skipWaiting())))
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== C && x !== 'compartido').map(x => caches.delete(x)))).then(() => self.clients.claim())))
 self.addEventListener('fetch', e => {
